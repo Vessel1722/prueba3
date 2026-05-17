@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vessel Games | Entretenimiento Premium</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,700;0,900&display=swap');
+
+        :root {
+            --primary: #8a2be2; 
+            --bg-color: #07070a;
+            --card-bg: #12121a;
+            --text-light: #ffffff;
+            --text-dim: #a0a0b0;
+            --accent: #00ffcc; 
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Montserrat', sans-serif; scroll-behavior: smooth; }
+        body { background-color: var(--bg-color); color: var(--text-light); overflow-x: hidden; }
+
+        /* --- NAVEGACIÓN --- */
+        nav { display: flex; justify-content: space-between; align-items: center; padding: 20px 5%; background: rgba(7, 7, 10, 0.85); backdrop-filter: blur(10px); position: fixed; width: 100%; top: 0; z-index: 100; border-bottom: 1px solid rgba(255,255,255,0.05); }
+        .logo { font-size: 1.4rem; font-weight: 900; letter-spacing: 2px; }
+        .logo span { color: var(--primary); }
+        .menu { display: flex; gap: 20px; }
+        .menu a { color: var(--text-light); text-decoration: none; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; transition: color 0.3s; }
+        .menu a:hover { color: var(--primary); }
+
+        /* --- SECCIÓN HERO --- */
+        .hero {
+            background-image: linear-gradient(to right, rgba(7,7,10,1) 10%, rgba(7,7,10,0.5) 50%, rgba(7,7,10,1) 90%), 
+                              url('https://i.imgur.com/3HozQBa.jpg'); 
+            background-size: cover;
+            background-position: center;
+            height: 90vh; 
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 0 10%;
+            position: relative;
+        }
+        .hero-content { max-width: 650px; margin-top: 40px; }
+        .badge { background: rgba(138, 43, 226, 0.2); color: #d4a5ff; padding: 6px 12px; border-radius: 20px; font-size
